@@ -1,25 +1,22 @@
 {
-	"name": "bark-cms-test-project",
+	"name": "bark-cms-netlify",
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"dev": "vite",
+		"build": "node build.mjs && bark build --base /admin --out dist/admin --content src/content",
+		"dev": "node build.mjs --serve",
 		"cms": "bark dev --content src/content",
-		"build": "vite build && bark build --base /admin --out dist/admin --content src/content",
-		"check": "bark check --content src/content",
-		"preview": "vite preview"
+		"check": "bark check --content src/content"
 	},
 	"dependencies": {
 		"@fontsource/lora": "^5.3.1",
-		"dompurify": "^3.5.1",
-		"marked": "^18.4.1",
-		"react": "^19.3.1",
-		"react-dom": "^19.3.1",
+		"marked": "^18.4.2",
 		"yaml": "^2.9.1"
 	},
 	"devDependencies": {
-		"@vitejs/plugin-react": "^6.3.1",
-		"bark-cms": "github:barkhalla/bark-cms#v0.3.6",
-		"vite": "^8.4.1"
+		"bark-cms": "github:barkhalla/bark-cms#v0.3.9"
+	},
+	"engines": {
+		"node": ">=22"
 	}
 }
