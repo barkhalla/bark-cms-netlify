@@ -3,7 +3,6 @@ site:
   live_reload: true
   demo: true
   theme: soft
-  layout: panes
 
 media:
   folder: public/media
