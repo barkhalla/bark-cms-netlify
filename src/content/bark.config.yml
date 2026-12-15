@@ -5,6 +5,11 @@ site:
   theme: soft
   layout: panes
 
+# Underline the phrases readers skim past (Settings → Experimental → Writing patterns)
+writing:
+  check: true
+  language: en
+
 media:
   folder: public/media
   url: /media
